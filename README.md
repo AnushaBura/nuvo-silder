@@ -3,6 +3,9 @@
 A simple responsive product slider built with **React** and **SCSS**.  
 Products are fetched from the [Fake Store API](https://fakestoreapi.com/).
 
+## Live Demo
+👉 [View App on Netlify](https://soft-fudge-e9decf.netlify.app/)
+
 ## Features
 - Product list with thumbnails and chevron buttons
 - Product detail panel with price, description, and rating
