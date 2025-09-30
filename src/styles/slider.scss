@@ -1,0 +1,63 @@
+.slider {
+  flex: 1;                // Take up equal space next to the detail panel
+  display: flex;
+  height: auto;           // Height adjusts based on parent (no fixed height)
+  overflow-y: auto;       // Enable vertical scrolling if content exceeds height
+  flex-direction: column; // Stack product items vertically
+  padding: 1rem;          // Inner spacing from edges
+  gap: 1rem;              // Space between slider items
+}
+
+.slider-item {
+  display: flex;
+  align-items: center;        // Vertically center product + chevron
+  justify-content: space-between; // Space between product card and chevron button
+  padding: 0.75rem 1rem;      // Inner spacing inside each item
+  border-radius: 6px;         // Rounded corners for a card-like feel
+  transition: background 0.2s ease; // Smooth hover/active transition
+
+  &:hover {
+    background: #eee;         // Light gray background on hover
+  }
+
+  &.active {
+    background: #e6f0ff;      // Highlight active product with blue background
+  }
+}
+
+.chevron-btn {
+  border: 2px solid #3f96b1;  // Outline in brand color
+  border-radius: 50%;         // Circular button
+  margin: 10px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;        // Center chevron vertically
+  justify-content: center;    // Center chevron horizontally
+  background: #fff;           // White background by default
+  cursor: pointer;            // Pointer cursor on hover
+  transition: all 0.3s ease;  // Smooth background + border-color transition
+
+  &.active {
+    background: #3f96b1;      // Fill with brand color when active
+
+    .chevron {
+      border-color: #fff;     // Chevron turns white inside active button
+    }
+  }
+}
+
+.chevron {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #0070f3; // Right stroke of chevron
+  border-bottom: 2px solid #0070f3; // Bottom stroke of chevron
+  transform: rotate(-45deg);       // Creates "right arrow" shape
+  transition: border-color 0.3s ease; // Chevron color transitions on active
+}
+
+.chevron-btn.left .chevron {
+  transform: rotate(135deg);  // Rotates to point left when needed
+}
+

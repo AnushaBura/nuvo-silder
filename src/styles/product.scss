@@ -1,0 +1,64 @@
+.product-card {
+  display: flex;
+  align-items: center;  // Vertically center image and title
+  gap: 1rem;            // Space between product image and title
+
+  img {
+    width: 80px;        // Thumbnail width
+    height: 140px;      // Taller height for consistent sizing
+    object-fit: contain; // Keep aspect ratio without cropping
+  }
+
+  h3 {
+    font-size: 1rem;    // Readable size for product titles
+    margin: 0;          // Remove default spacing
+    font-weight: 500;   // Medium weight for emphasis
+    color: #222;        // Dark gray for strong readability
+  }
+}
+
+.detail-box {
+  flex: 1;                             // Take up equal space with slider
+  background: white;                   // White panel for contrast
+  padding: 2rem;                       // Inner spacing for readability
+  border-radius: 8px;                  // Rounded corners
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); // Subtle shadow for elevation
+
+  display: flex;
+  flex-direction: column;              // Stack details top-to-bottom
+}
+
+.detail-box h2 {
+  margin: 0 0 1rem 0; // Remove top margin, add spacing below
+}
+
+.detail-box p {
+  margin-bottom: 1rem; // Space between text blocks
+  line-height: 1.4;    // Improve readability
+  color: #333;         // Standard dark gray for body text
+}
+
+.detail-box .rating {
+  display: flex;        // Align stars and count inline
+  align-items: center;  // Vertically align stars with count
+  margin-bottom: 1.5rem; // Add spacing before next section
+}
+
+.star {
+  color: #f5a623 !important; // Bright gold color for filled stars
+}
+
+.detail-box .add-btn {
+  margin-top: auto;     // Pushes button to the bottom of the panel
+  background: #3f96b1;  // Primary brand color for CTA
+  border: none;         
+  padding: 0.7rem 1.25rem; // Comfortable click target
+  color: white;         // White text on colored button
+  font-size: 1rem;      
+  border-radius: 4px;   // Slightly rounded button
+  cursor: pointer;      // Show pointer on hover
+
+  &:hover {
+    background: #3f96b1; // Could use a darker shade for hover effect
+  }
+}

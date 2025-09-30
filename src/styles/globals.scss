@@ -1,0 +1,29 @@
+.app-container {
+  display: flex;
+  flex-direction: column; // Stack header and body vertically
+  align-items: center;    // Center content horizontally
+  background: #f2f2f2;    // Light gray background for contrast
+}
+
+.app-header {
+  text-align: center;     // Center align text (heading + paragraph)
+  max-width: 700px;       // Restrict text width for readability
+
+  h1 {
+    margin-bottom: 0.5rem; // Space between heading and paragraph
+  }
+
+  p {
+    color: #555;           // Slightly muted gray for secondary text
+  }
+}
+
+.app-body {
+  display: flex;          // Horizontal layout → slider on left, detail on right
+  width: 100%;
+  max-width: 1000px;      // Prevent layout from stretching too wide
+  gap: 2rem;              // Space between slider and detail panels
+
+  height: 80vh;           // Occupies most of the viewport height (minus header area)
+  align-items: stretch;   // Ensures slider and detail box have equal height
+}
